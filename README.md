@@ -4,7 +4,7 @@ CareerLens AI is a planned Chrome and Edge extension for researching employers, 
 
 [简体中文](README.zh-CN.md) · [English PRD V5.2](docs/prd/en/PRD-V5.2.md) · [Design changelog](CHANGELOG.md)
 
-**Project status:** Architecture frozen. V5.2 is the English engineering review baseline with conditional entry to M00. The extension is in planning, and M01 requires M00 acceptance and a frozen Technical Design Document (TDD).
+**Project status:** Architecture frozen. V5.2 is the English engineering review baseline with conditional entry to M00. The extension is in planning, and M01 requires M00 acceptance and a frozen Technical Design Document (TDD). Repository is public as of 2026-12-07.
 
 ## What a job seeker sees
 

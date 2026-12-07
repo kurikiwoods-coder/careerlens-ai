@@ -2,7 +2,13 @@
 
 This log tracks product requirements and review decisions. The [English V5.2 PRD](docs/prd/en/PRD-V5.2.md) is the current engineering review baseline.
 
-## V5.2 English review baseline · 2026-11-26
+## Public repository · 2026-12-07
+
+- Changed visibility from Private to Public on 2026-12-07.
+- English README records "Repository is public as of 2026-12-07."
+-  Chinese README synced in PR #3.
+ 
+ ## V5.2 English review baseline · 2026-11-26
 
 - Added FR-13 for one P0 extension build with English by default and selectable Simplified Chinese. The bilingual demo starts in M01, with bilingual regression at the AU and M11 gates.
 - Defined stable translation keys and language-neutral API values. UI locale, market, job language, source language and model calibration version are recorded separately.

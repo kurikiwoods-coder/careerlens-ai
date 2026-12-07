@@ -4,7 +4,7 @@ CareerLens AI 计划以 Chrome 和 Edge 浏览器插件的形式，帮助求职�
 
 [English README](README.md) · [英文 PRD V5.2](docs/prd/en/PRD-V5.2.md) · [中文 V5.2 原稿](docs/prd/zh-CN/CareerLens_AI_PRD_V5.2_Review.docx) · [迭代记录](CHANGELOG.md)
 
-**项目状态**　架构已冻结，英文 V5.2 是当前工程评审基线。M00 有条件准入，M00 验收和技术设计文档（TDD）冻结后才进入 M01。
+**项目状态**　架构已冻结，英文 V5.2 是当前工程评审基线。M00 有条件准入，M00 验收和技术设计文档（TDD）冻结后才进入 M01。仓库已于2026-12-07公开。
 
 ## 产品流程
 
